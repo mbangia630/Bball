@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-03T15:23:38.912Z",
+  "timestampCST": "Dec 3, 2026, 9:23 AM CST",
+  "type": "BASELINE_SET",
+  "message": "Scheduled update complete. This is the new baseline. Next runs will show changes relative to this snapshot.",
+  "baselineTime": "Dec 3, 2026, 9:23 AM CST",
+  "totalPredictions": 0,
+  "deltas": [],
+  "summary": {
+    "totalGamesCompared": 0,
+    "gamesChanged": 0,
+    "winnersFlipped": 0,
+    "newMatchups": 0,
+    "avgSpreadChange": 0,
+    "biggestMover": "None — this is the baseline"
+  }
+}
