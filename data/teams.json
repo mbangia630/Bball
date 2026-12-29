@@ -40,7 +40,7 @@
       "toF": 9,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:30.190Z"
+    "lastStatsUpdate": "2026-12-29T20:32:53.950Z"
   },
   "Prairie View": {
     "em": -8,
@@ -83,7 +83,7 @@
       "toF": 8.5,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:30.250Z"
+    "lastStatsUpdate": "2026-12-29T20:32:54.023Z"
   },
   "Miami OH": {
     "em": 8,
@@ -126,7 +126,7 @@
       "toF": 10,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:27.042Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.524Z"
   },
   "Duke": {
     "em": 40.6,
@@ -169,32 +169,32 @@
       "toF": 11.2,
       "t": 69.2
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.124Z",
+    "lastStatsUpdate": "2026-12-29T20:32:46.587Z",
     "_name": "Duke",
     "_teamK": 20
   },
   "Arizona": {
     "em": 37.3,
-    "em_r": 26.8,
+    "em_r": 27,
     "efg": 57.5,
-    "efg_r": 57.9,
+    "efg_r": 57.8,
     "tor": 15.8,
-    "tor_r": 16,
+    "tor_r": 15.6,
     "orb": 31.2,
     "orb_r": 40,
     "ftr": 36.8,
-    "ftr_r": 42.6,
+    "ftr_r": 42.7,
     "tpt": 39,
     "tpt_r": 36,
     "ast": 54,
     "ast_r": 55.2,
     "mg": 14.5,
-    "mg_r": 19.3,
+    "mg_r": 19.4,
     "o": 120.5,
     "o_r": 124.2,
     "d": 83.2,
     "d_r": 97.3,
-    "t": 71.9,
+    "t": 72,
     "elo": 2170,
     "lk": -0.01,
     "st": 0.63,
@@ -214,7 +214,7 @@
       "toF": 9.8,
       "t": 71.5
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.244Z",
+    "lastStatsUpdate": "2026-12-29T20:32:46.714Z",
     "_name": "Arizona",
     "_teamK": 20
   },
@@ -259,7 +259,7 @@
       "toF": 10.5,
       "t": 66.8
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.306Z",
+    "lastStatsUpdate": "2026-12-29T20:32:46.791Z",
     "_name": "Michigan",
     "_teamK": 20
   },
@@ -304,7 +304,7 @@
       "toF": 10,
       "t": 68.5
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.338Z"
+    "lastStatsUpdate": "2026-12-29T20:32:46.925Z"
   },
   "UConn": {
     "em": 29.8,
@@ -347,7 +347,7 @@
       "toF": 11.2,
       "t": 67.2
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.419Z",
+    "lastStatsUpdate": "2026-12-29T20:32:46.989Z",
     "_name": "UConn",
     "_teamK": 20
   },
@@ -392,7 +392,7 @@
       "toF": 11.5,
       "t": 65.5
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.456Z",
+    "lastStatsUpdate": "2026-12-29T20:32:47.068Z",
     "_name": "Houston",
     "_teamK": 20
   },
@@ -437,7 +437,7 @@
       "toF": 10.8,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.525Z",
+    "lastStatsUpdate": "2026-12-29T20:32:47.142Z",
     "_name": "Iowa State",
     "_teamK": 20
   },
@@ -482,7 +482,7 @@
       "toF": 9.5,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.585Z",
+    "lastStatsUpdate": "2026-12-29T20:32:47.207Z",
     "_name": "Purdue",
     "_teamK": 20
   },
@@ -527,7 +527,7 @@
       "toF": 10.5,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.638Z",
+    "lastStatsUpdate": "2026-12-29T20:32:47.267Z",
     "_name": "Michigan St.",
     "_teamK": 20
   },
@@ -572,7 +572,7 @@
       "toF": 9,
       "t": 70
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.700Z",
+    "lastStatsUpdate": "2026-12-29T20:32:47.344Z",
     "_name": "Illinois",
     "_teamK": 20
   },
@@ -617,7 +617,7 @@
       "toF": 9.2,
       "t": 70
     },
-    "lastStatsUpdate": "2026-12-28T23:06:22.962Z"
+    "lastStatsUpdate": "2026-12-29T20:32:47.634Z"
   },
   "Virginia": {
     "em": 22,
@@ -641,7 +641,7 @@
     "d": 86,
     "d_r": 102.6,
     "t": 68.3,
-    "elo": 1860,
+    "elo": 1867,
     "lk": 0.005,
     "st": 0.4,
     "ci": 0,
@@ -660,7 +660,7 @@
       "toF": 9.5,
       "t": 59
     },
-    "lastStatsUpdate": "2026-12-28T23:06:23.058Z"
+    "lastStatsUpdate": "2026-12-29T20:32:47.726Z"
   },
   "Kansas": {
     "em": 23.5,
@@ -703,7 +703,7 @@
       "toF": 10.2,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:23.133Z"
+    "lastStatsUpdate": "2026-12-29T20:32:47.836Z"
   },
   "Nebraska": {
     "em": 21.5,
@@ -746,7 +746,7 @@
       "toF": 10,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:23.210Z",
+    "lastStatsUpdate": "2026-12-29T20:32:48.041Z",
     "_name": "Nebraska",
     "_teamK": 20
   },
@@ -791,7 +791,7 @@
       "toF": 10.8,
       "t": 71
     },
-    "lastStatsUpdate": "2026-12-28T23:06:23.567Z",
+    "lastStatsUpdate": "2026-12-29T20:32:48.119Z",
     "_name": "Arkansas",
     "_teamK": 20
   },
@@ -836,7 +836,7 @@
       "toF": 9.5,
       "t": 71
     },
-    "lastStatsUpdate": "2026-12-28T23:06:23.620Z",
+    "lastStatsUpdate": "2026-12-29T20:32:48.202Z",
     "_name": "Alabama",
     "_teamK": 20
   },
@@ -881,7 +881,7 @@
       "toF": 10.8,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:23.668Z",
+    "lastStatsUpdate": "2026-12-29T20:32:48.282Z",
     "_name": "St. John's",
     "_teamK": 20
   },
@@ -926,30 +926,30 @@
       "toF": 10.5,
       "t": 70
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.320Z"
+    "lastStatsUpdate": "2026-12-29T20:32:48.360Z"
   },
   "Texas Tech": {
     "em": 22.8,
-    "em_r": 5.5,
+    "em_r": 7.8,
     "efg": 52.5,
-    "efg_r": 50.6,
+    "efg_r": 51.9,
     "tor": 16.8,
     "tor_r": 17,
     "orb": 30.2,
     "orb_r": 40,
     "ftr": 40.5,
-    "ftr_r": 34.1,
+    "ftr_r": 32.3,
     "tpt": 34,
     "tpt_r": 39.3,
     "ast": 49,
     "ast_r": 55.4,
     "mg": 9.5,
-    "mg_r": 3.6,
+    "mg_r": 5.1,
     "o": 112.8,
-    "o_r": 111.9,
+    "o_r": 114.3,
     "d": 90,
-    "d_r": 106.4,
-    "t": 65.8,
+    "d_r": 106.5,
+    "t": 65.7,
     "elo": 1799,
     "lk": 0.02,
     "st": 0.2,
@@ -969,7 +969,7 @@
       "toF": 10.2,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.392Z"
+    "lastStatsUpdate": "2026-12-29T20:32:48.428Z"
   },
   "Wisconsin": {
     "em": 20.5,
@@ -1012,7 +1012,7 @@
       "toF": 9.8,
       "t": 64
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.455Z"
+    "lastStatsUpdate": "2026-12-29T20:32:48.513Z"
   },
   "Louisville": {
     "em": 20.5,
@@ -1055,7 +1055,7 @@
       "toF": 9.8,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.693Z"
+    "lastStatsUpdate": "2026-12-29T20:32:48.782Z"
   },
   "N. Carolina": {
     "em": 19.5,
@@ -1098,7 +1098,7 @@
       "toF": 9.5,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.733Z"
+    "lastStatsUpdate": "2026-12-29T20:32:48.863Z"
   },
   "BYU": {
     "em": 19.2,
@@ -1141,7 +1141,7 @@
       "toF": 9.8,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.780Z"
+    "lastStatsUpdate": "2026-12-29T20:32:48.934Z"
   },
   "Tennessee": {
     "em": 21.5,
@@ -1184,7 +1184,7 @@
       "toF": 11,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.841Z",
+    "lastStatsUpdate": "2026-12-29T20:32:49.084Z",
     "_name": "Tennessee",
     "_teamK": 20
   },
@@ -1229,7 +1229,7 @@
       "toF": 10,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.894Z"
+    "lastStatsUpdate": "2026-12-29T20:32:49.178Z"
   },
   "St. Mary's": {
     "em": 19.5,
@@ -1272,30 +1272,30 @@
       "toF": 9.5,
       "t": 63
     },
-    "lastStatsUpdate": "2026-12-28T23:06:24.949Z"
+    "lastStatsUpdate": "2026-12-29T20:32:49.262Z"
   },
   "Kentucky": {
     "em": 17,
-    "em_r": 15.6,
+    "em_r": 15,
     "efg": 52.5,
-    "efg_r": 56.3,
+    "efg_r": 55.9,
     "tor": 16.5,
-    "tor_r": 14.4,
+    "tor_r": 14.5,
     "orb": 30,
     "orb_r": 40,
     "ftr": 38,
-    "ftr_r": 26.4,
+    "ftr_r": 27.1,
     "tpt": 34.5,
     "tpt_r": 34.1,
     "ast": 49,
     "ast_r": 56.9,
     "mg": 3,
-    "mg_r": 10.5,
+    "mg_r": 10,
     "o": 111,
-    "o_r": 119.6,
+    "o_r": 119.9,
     "d": 94,
-    "d_r": 104,
-    "t": 67.3,
+    "d_r": 104.9,
+    "t": 66.7,
     "elo": 1727,
     "lk": 0.015,
     "st": -0.05,
@@ -1315,7 +1315,7 @@
       "toF": 9.8,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.387Z"
+    "lastStatsUpdate": "2026-12-29T20:32:49.342Z"
   },
   "Miami FL": {
     "em": 17,
@@ -1358,7 +1358,7 @@
       "toF": 10,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.445Z"
+    "lastStatsUpdate": "2026-12-29T20:32:49.441Z"
   },
   "Ohio State": {
     "em": 16.8,
@@ -1401,7 +1401,7 @@
       "toF": 10,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.519Z"
+    "lastStatsUpdate": "2026-12-29T20:32:49.545Z"
   },
   "Clemson": {
     "em": 17.5,
@@ -1425,7 +1425,7 @@
     "d": 94.5,
     "d_r": 107.1,
     "t": 65.3,
-    "elo": 1595,
+    "elo": 1588,
     "lk": 0.005,
     "st": 0.3,
     "ci": 0,
@@ -1444,7 +1444,7 @@
       "toF": 9.8,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.568Z"
+    "lastStatsUpdate": "2026-12-29T20:32:49.636Z"
   },
   "Georgia": {
     "em": 16.5,
@@ -1487,7 +1487,7 @@
       "toF": 10.2,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.867Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.031Z"
   },
   "Villanova": {
     "em": 16.5,
@@ -1530,7 +1530,7 @@
       "toF": 9.8,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.922Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.163Z"
   },
   "TCU": {
     "em": 15.2,
@@ -1573,7 +1573,7 @@
       "toF": 10,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.162Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.366Z"
   },
   "Iowa": {
     "em": 15.8,
@@ -1616,7 +1616,7 @@
       "toF": 9.5,
       "t": 62
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.814Z",
+    "lastStatsUpdate": "2026-12-29T20:32:49.963Z",
     "_name": "Iowa",
     "_teamK": 20
   },
@@ -1661,7 +1661,7 @@
       "toF": 10.5,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.208Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.505Z"
   },
   "Utah State": {
     "em": 19.2,
@@ -1704,7 +1704,7 @@
       "toF": 10,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:25.973Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.300Z"
   },
   "UCF": {
     "em": 15.8,
@@ -1747,7 +1747,7 @@
       "toF": 9.5,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.418Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.775Z"
   },
   "Texas A&M": {
     "em": 17.8,
@@ -1790,7 +1790,7 @@
       "toF": 10,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.578Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.901Z"
   },
   "Santa Clara": {
     "em": 16.8,
@@ -1833,7 +1833,7 @@
       "toF": 9.5,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.812Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.195Z"
   },
   "Missouri": {
     "em": 15.5,
@@ -1876,7 +1876,7 @@
       "toF": 9.5,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.917Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.288Z"
   },
   "VCU": {
     "em": 18.2,
@@ -1919,7 +1919,7 @@
       "toF": 11,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.288Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.577Z"
   },
   "S. Florida": {
     "em": 16.2,
@@ -1962,7 +1962,7 @@
       "toF": 10.5,
       "t": 70
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.381Z"
+    "lastStatsUpdate": "2026-12-29T20:32:50.657Z"
   },
   "SMU": {
     "em": 17.5,
@@ -2005,7 +2005,7 @@
       "toF": 10,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.951Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.371Z"
   },
   "Texas": {
     "em": 14.2,
@@ -2048,7 +2048,7 @@
       "toF": 10,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:26.996Z",
+    "lastStatsUpdate": "2026-12-29T20:32:51.449Z",
     "_name": "Texas",
     "_teamK": 20
   },
@@ -2093,7 +2093,7 @@
       "toF": 10,
       "t": 62
     },
-    "lastStatsUpdate": "2026-12-28T23:06:27.256Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.674Z"
   },
   "McNeese": {
     "em": 12.5,
@@ -2136,7 +2136,7 @@
       "toF": 11.5,
       "t": 71
     },
-    "lastStatsUpdate": "2026-12-28T23:06:27.295Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.746Z"
   },
   "Akron": {
     "em": 12.5,
@@ -2179,30 +2179,30 @@
       "toF": 9.2,
       "t": 67.5
     },
-    "lastStatsUpdate": "2026-12-28T23:06:27.598Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.810Z"
   },
   "High Point": {
     "em": 7.5,
-    "em_r": 18.5,
+    "em_r": 21.6,
     "efg": 51,
-    "efg_r": 54.1,
+    "efg_r": 54.9,
     "tor": 17.5,
-    "tor_r": 17.8,
+    "tor_r": 17.3,
     "orb": 32,
     "orb_r": 40,
     "ftr": 36,
-    "ftr_r": 39.8,
+    "ftr_r": 38.1,
     "tpt": 35.5,
     "tpt_r": 35.6,
     "ast": 51,
     "ast_r": 53.6,
     "mg": 8,
-    "mg_r": 13.1,
+    "mg_r": 15.5,
     "o": 107,
-    "o_r": 117.5,
+    "o_r": 119,
     "d": 99.5,
-    "d_r": 99,
-    "t": 70.7,
+    "d_r": 97.4,
+    "t": 71.8,
     "elo": 1696,
     "lk": -0.008,
     "st": 0.46,
@@ -2222,7 +2222,7 @@
       "toF": 9.5,
       "t": 70
     },
-    "lastStatsUpdate": "2026-12-28T23:06:27.734Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.908Z"
   },
   "Cal Baptist": {
     "em": 5.2,
@@ -2265,7 +2265,7 @@
       "toF": 9,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:27.985Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.202Z"
   },
   "Troy": {
     "em": 8.2,
@@ -2308,7 +2308,7 @@
       "toF": 9.5,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.023Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.288Z"
   },
   "Hofstra": {
     "em": 10.8,
@@ -2351,7 +2351,7 @@
       "toF": 9.2,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.058Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.369Z"
   },
   "Hawaii": {
     "em": 5,
@@ -2394,7 +2394,7 @@
       "toF": 9,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.137Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.434Z"
   },
   "N. Dakota St.": {
     "em": 1.2,
@@ -2437,7 +2437,7 @@
       "toF": 9,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.180Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.502Z"
   },
   "Penn": {
     "em": -0.5,
@@ -2480,7 +2480,7 @@
       "toF": 9,
       "t": 65
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.240Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.580Z"
   },
   "Wright St.": {
     "em": 4.5,
@@ -2523,7 +2523,7 @@
       "toF": 9,
       "t": 69
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.278Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.666Z"
   },
   "Kennesaw St.": {
     "em": -2,
@@ -2566,7 +2566,7 @@
       "toF": 9,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.334Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.758Z"
   },
   "Furman": {
     "em": 6.5,
@@ -2609,7 +2609,7 @@
       "toF": 9,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.465Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.849Z"
   },
   "Idaho": {
     "em": -8.5,
@@ -2652,7 +2652,7 @@
       "toF": 8.5,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:28.523Z"
+    "lastStatsUpdate": "2026-12-29T20:32:52.918Z"
   },
   "Queens": {
     "em": -5,
@@ -2737,7 +2737,7 @@
       "toF": 9,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:29.034Z"
+    "lastStatsUpdate": "2026-12-29T20:32:53.528Z"
   },
   "Siena": {
     "em": -3.5,
@@ -2780,7 +2780,7 @@
       "toF": 8.5,
       "t": 65
     },
-    "lastStatsUpdate": "2026-12-28T23:06:29.069Z"
+    "lastStatsUpdate": "2026-12-29T20:32:53.594Z"
   },
   "LIU": {
     "em": -10,
@@ -2823,7 +2823,7 @@
       "toF": 8,
       "t": 66
     },
-    "lastStatsUpdate": "2026-12-28T23:06:29.191Z"
+    "lastStatsUpdate": "2026-12-29T20:32:53.676Z"
   },
   "UMBC": {
     "em": 0.5,
@@ -2866,7 +2866,7 @@
       "toF": 9,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:29.228Z"
+    "lastStatsUpdate": "2026-12-29T20:32:53.747Z"
   },
   "Lehigh": {
     "em": -2.5,
@@ -2909,7 +2909,7 @@
       "toF": 8.5,
       "t": 67
     },
-    "lastStatsUpdate": "2026-12-28T23:06:30.142Z"
+    "lastStatsUpdate": "2026-12-29T20:32:53.880Z"
   },
   "NC State": {
     "em": 10,
@@ -2952,6 +2952,6 @@
       "toF": 10,
       "t": 68
     },
-    "lastStatsUpdate": "2026-12-28T23:06:27.213Z"
+    "lastStatsUpdate": "2026-12-29T20:32:51.603Z"
   }
 }
