@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "generatedAtCST": "12/30/2026, 5:44:34 PM CST",
-  "modelVersion": 344,
+  "date": "2026-12-31",
+  "generatedAtCST": "12/31/2026, 2:18:55 PM CST",
+  "modelVersion": 345,
   "engineVersion": "v9.0-montecarlo",
   "today": {
     "gamesGraded": 15,
